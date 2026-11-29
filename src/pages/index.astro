@@ -1,0 +1,43 @@
+---
+const title = "txt.rxvn.cc";
+const description = "A simple text editor built with Astro.";
+---
+
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+  }
+  body {
+    background-color: Canvas;
+    color: CanvasText;
+    font-family: monospace;
+    font-size: 1rem;
+  }
+  textarea {
+    display: block;
+    width: 100%;
+    min-height: 100dvh;
+    padding: 1rem;
+    border: 0;
+    font: inherit;
+    resize: none;
+  }
+</style>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href="https://txt.rxvn.cc/" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  </head>
+  <body>
+    <textarea autofocus></textarea>
+  </body>
+</html>
